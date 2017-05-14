@@ -9,3 +9,15 @@ There are a few easy steps to adding custom sounds to the Howler alarms:
 
 Notes:
 1) Naming - ALL CUSTOM SOUND FILES MUST FOLLOW A NAMING CONVENTION! (Caps, so you notice the importance of the text). naming convention is - alarm-whatever-you-want-here.oog . This is important for the game to actually load the sound.
+
+An Example is provided below:
+Sound file is alarm-star-wars.oog
+
+![Folder Layout](http://i.imgur.com/Bq7GGKD.png)
+File Folder, with the sound file in the proper location
+
+![sounds.json contents](http://i.imgur.com/FZ6YcUl.png)
+Sounds.json contents
+
+![Config file](http://i.imgur.com/pkMmG6J.png)
+Config File with added sound
